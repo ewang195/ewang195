@@ -6,7 +6,7 @@
 Testing and developing Thesaurium, resolving issues and improving it with each round of feedback.
 
 ### Thesaurium
-*Media Library & Streaming Engine · currently closed testing*
+*Media Library & Streaming Engine - currently in closed testing*
 
 Indexes large libraries quickly and supports playback across devices on a local network.
 
