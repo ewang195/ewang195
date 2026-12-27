@@ -1,16 +1,18 @@
-## Hi there 👋
+## Eric Wang
 
-<!--
-**ewang195/ewang195** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://www.google.com/s2/favicons?domain=uwo.ca&sz=128" width="16" alt="Western University logo"> Computer Science, Western University &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/eric-wang-024b63280/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="16" alt="LinkedIn"></a> [LinkedIn](https://www.linkedin.com/in/eric-wang-024b63280/)
 
-Here are some ideas to get you started:
+### Current focus
+Testing and developing Thesaurium, resolving issues and improving it with each round of feedback.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Thesaurium
+*Media Library & Streaming Engine · currently closed testing*
+
+Indexes large libraries quickly and supports playback across devices on a local network.
+
+### Languages and tools
+*Including but not limited to:* Java, Python, SQL, HTML, and some C++.
+
+---
+
+> Always, always, push towards the light. (Chris Wright)
